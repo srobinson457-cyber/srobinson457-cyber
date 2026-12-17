@@ -2,7 +2,7 @@
 
 I'm a patrol sergeant in Georgia. Part of my job is final approval on the incident and motor vehicle crash reports my shift writes, roughly 40 to 60 a month. A report can be well written and still be wrong, and the wrong ones rarely look wrong.
 
-On my own time I run ParentPulse (myparentpulse.app), a family organization app. On my own projects I build with Claude Code, directing AI agents that write the code; I set the rules, guardrails and defense-in-depth controls, and I review and verify everything before it ships.
+On my own time I run ParentPulse (myparentpulse.app), a family organization app. On my own projects I build with Claude Code, directing AI agents that write the code; I set the rules, guardrails and defense-in-depth controls. I decide what gets built and what counts as proof; automated checks gate every change before it merges.
 
 One premium feature is a weekly report, written by a large language model, that tells parents how their family's week went. The day before launch, 24 July 2026, I sat down and read that report the way a parent would, asking of every number where it came from. It was wrong in ways no automated test would have caught:
 
